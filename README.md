@@ -50,3 +50,6 @@ to ensure the frame is ready as early as safely possible.
 * **Thermal Control via Coasting:** Avoids the excessive heat of 
 running at 100% flat out by allowing the silicon to cool down during 
 verified safety margins at the end of a frame cycle.
+
+Credits : Sighthough , Google Gemini 3.5 flash ai
+MIT licence included in the directory
