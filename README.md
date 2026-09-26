@@ -51,5 +51,5 @@ to ensure the frame is ready as early as safely possible.
 running at 100% flat out by allowing the silicon to cool down during 
 verified safety margins at the end of a frame cycle.
 
-Credits : [sighthough](https://youtu.be/UtPiUGwu-0Q) , Google Gemini 3.5 flash ai
+*Co-authored by [sighthough](https://youtu.be/UtPiUGwu-0Q) and [Googles Gemini](https://www.youtube.com/shorts/R3Qo4rBgrD8).*
 MIT licence included in the directory
